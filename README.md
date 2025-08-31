@@ -8,6 +8,10 @@ A simple and elegant web-based chatbot interface powered by the Gemini API.
 *   **Responsive design:** Works on both desktop and mobile browsers.
 *   **Powered by Gemini:** Leverages the power of Google's Gemini for intelligent and context-aware responses.
 
+## Preview
+
+![alt text](image.png)
+
 ## Getting Started
 
 ### Prerequisites
